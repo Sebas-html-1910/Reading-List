@@ -8,7 +8,7 @@ import { removeToList } from './services/removeToList';
 import { saveInLocalStorage } from './services/saveInLocalStorage';
 import { onStorage } from './services/onStorage';
 
-export default function App() {
+export default function App(): ReactNode {
   const [booksList, setBooksList] = useState<BookE[] | null>(null);
   const [genderFilter, setGenderFilter] = useState('Todas');
   const [readingList, setReadingList] = useState<BookE[]>(() => {
